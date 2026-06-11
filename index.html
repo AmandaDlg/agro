@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroConsciente - Crise Hídrica e o Futuro do Campo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="icones-flutuantes">
+        <div class="icone">🌱</div>
+        <div class="icone">🚜</div>
+        <div class="icone">🌽</div>
+        <div class="icone">🐄</div>
+        <div class="icone">☀️</div>
+        <div class="icone">💧</div>
+        <div class="icone">🌾</div>
+        <div class="icone">🐔</div>
+        <div class="icone">🍎</div>
+        <div class="icone">🌻</div>
+    </div>
+
+    <header>
+        <div class="logo">Agro<span>Consciente</span></div>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#problema">O Desafio</a>
+            <a href="#causas">Causas</a>
+            <a href="#solucoes">Soluções</a>
+            <a href="#forum">Participe</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>O Desafio da Água na Agricultura Moderna</h1>
+            <p>Mudanças climáticas e escassez hídrica ameaçam a segurança alimentar global. Entenda o impacto real e como a tecnologia pode salvar nossas colheitas.</p>
+            <a href="#problema" class="btn-principal">Entender o Cenário</a>
+        </div>
+    </section>
+
+    <section id="problema" class="stats-section">
+        <h2>A Urgência Coberta de Dados</h2>
+        <p class="subtitulo">A agricultura consome a maior parte da água doce do planeta e é a primeira a sofrer com a seca.</p>
+        
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-number" data-target="70">0</div>
+                <p class="stat-label"> de toda a água doce do mundo é usada pela agricultura (FAO)</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="30">0</div>
+                <p class="stat-label"> de queda potencial na produção agrícola global até 2050 sem adaptação</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="80">0</div>
+                <p class="stat-label"> das perdas econômicas por seca são absorvidas pelo setor agropecuário</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="causas" class="causas-section">
+        <h2>O que está gerando essa crise?</h2>
+        <div class="causas-grid">
+            <div class="causa-box">
+                <div class="icon-placeholder amarelo">⚠️</div>
+                <h3>Extremos Climáticos</h3>
+                <p>O aquecimento global desregulou o ciclo das chuvas. Regiões agrícolas enfrentam períodos prolongados de estiagem severa ou temporais que destroem o solo.</p>
+            </div>
+            <div class="causa-box">
+                <div class="icon-placeholder azul">💧</div>
+                <h3>Desperdício e Manejo Inadequado</h3>
+                <p>Sistemas de irrigação antigos (como inundação) perdem muita água por evaporação antes mesmo de chegar às raízes das plantas.</p>
+            </div>
+            <div class="causa-box">
+                <div class="icon-placeholder verde">🌱</div>
+                <h3>Degradação do Solo</h3>
+                <p>Solos compactados e sem cobertura vegetal perdem a capacidade de reter a água da chuva, aumentando o escoamento superficial e secando os lençóis freáticos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="solucoes" class="solucoes-section">
+        <h2>Caminhos para a Sustentabilidade</h2>
+        <p class="subtitulo">Clique nos cartões para descobrir como a tecnologia e a ciência estão mudando as regras do jogo.</p>
+        
+        <div class="solucoes-container">
+            <div class="solucao-card" onclick="revelarDetalhe(this)">
+                <div class="card-front verde">
+                    <h3>Irrigação de Precisão</h3>
+                    <span class="click-aviso">Clique para ler ➔</span>
+                </div>
+                <div class="card-back">
+                    <p>Sistemas de gotejamento subterrâneo aliados a sensores de umidade no solo garantem que a planta receba a quantidade exata de água, reduzindo o consumo em até 50%.</p>
+                </div>
+            </div>
+
+            <div class="solucao-card" onclick="revelarDetalhe(this)">
+                <div class="card-front azul">
+                    <h3>Biotecnologia e Sementes</h3>
+                    <span class="click-aviso">Clique para ler ➔</span>
+                </div>
+                <div class="card-back">
+                    <p>Desenvolvimento de cultivares geneticamente modificadas ou selecionadas em laboratório que são altamente resistentes ao estresse hídrico e ao calor extremo.</p>
+                </div>
+            </div>
+
+            <div class="solucao-card" onclick="revelarDetalhe(this)">
+                <div class="card-front amarelo">
+                    <h3>Plantio Direto e Bioinsumos</h3>
+                    <span class="click-aviso">Clique para ler ➔</span>
+                </div>
+                <div class="card-back">
+                    <p>Manter a palhada no solo protege a umidade da terra. O uso de microrganismos (como fungos micorrízicos) ajuda as raízes das plantas a buscar água mais fundo no solo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="forum" class="quiz-section">
+        <div class="quiz-box">
+            <h2>Seja o Tomador de Decisão</h2>
+            <p>Se você gerenciasse uma fazenda, qual prática priorizaria para combater a seca?</p>
+            <div class="quiz-options">
+                <button onclick="responderQuiz('A')">A) Instalar sensores de Inteligência Artificial</button>
+                <button onclick="responderQuiz('B')">B) Recuperar as matas ciliares e nascentes</button>
+                <button onclick="responderQuiz('C')">C) Trocar as sementes por variedades resistentes</button>
+            </div>
+            <div id="quiz-resultado" class="quiz-resultado"></div>
+        </div>
+    </section>
+
+    
+    <script src="script.js"></script>
+    <div class="acessibilidade-container">
+        <button class="btn-acessibilidade-trigger" onclick="toggleMenuAcessibilidade()" aria-label="Abrir opções de acessibilidade">
+            💬
+        </button>
+    
+        <div id="painel-acessibilidade" class="painel-acessibilidade">
+            <h3>Acessibilidade</h3>
+            <hr>
+            
+            <div class="opcao-acessibilidade">
+                <p>Visualização:</p>
+                <button onclick="alternarModoEscuro()">🌓 Alternar Claro/Escuro</button>
+            </div>
+    
+            <div class="opcao-acessibilidade">
+                <p>Áudio:</p>
+                <button onclick="ouvirPagina()">🔊 Ouvir Página</button>
+                <button onclick="pararAudio()" style="background-color: #e63946; margin-top: 5px;">⏹️ Parar Áudio</button>
+            </div>
+    
+            <div class="opcao-acessibilidade">
+                <p>Linguagem de Sinais:</p>
+                <button onclick="ativarVLibras()">🤟 Ativar VLibras (LIBRAS)</button>
+            </div>
+        </div>
+    </div>
+    
+    <div vw class="enabled">
+        <div vw-access-button class="active" style="display:none !important;"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        // Inicializador do VLibras
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <footer>
+        <p>&copy; 2026 AgroConsciente. por <B>Amanda Delgado</B> <p>Colégio Estadual Irmã Ambrósia Sabatovich - e.f.m </p> </p>
+        <p> Desenvolvido com foco no futuro e na preservação dos nossos recursos.</p>
+    </footer>
+
+</body>
+</html>
